@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Grid Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #fcd34d; /* amber-200 */
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #b45309; /* amber-700 */
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #92400e; /* darker amber */
+}
+</style>
+<body>
+<div class="bg-amber-900 min-h-screen grid grid-cols-4 max-sm:grid-cols-1 max-lg:grid-cols-2 gap-6 p-6 justify-items-center">
+  <div class="h-72 w-72 bg-amber-400 border border-black rounded-2xl overflow-auto custom-scrollbar">
+    <h1 class="text-xl text-black font-sans font-bold px-2 py-3">Hello Guys</h1>
+    <p class="text-base font-sans px-2 py-3">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio blanditiis placeat dolore cum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem fugiat eum necessitatibus velit quas accusamus labore ex laudantium praesentium optio? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Debitis eligendi error esse saepe, voluptatum nemo adipisci placeat et aperiam voluptas?
+    </p>
+  </div>
+  <div class="h-72 w-72 bg-amber-400 border border-black rounded-2xl">
+    <h1 class="text-xl text-black font-sans font-bold px-2 py-3">Hello Guys</h1>
+    <p class="text-base font-sans px-2 py-3">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio blanditiis placeat dolore cum.
+    </p>
+  </div>
+  <div class="h-72 w-72 bg-amber-400 border border-black rounded-2xl">
+    <h1 class="text-xl text-black font-sans font-bold px-2 py-3">Hello Guys</h1>
+    <p class="text-base font-sans px-2 py-3">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio blanditiis placeat dolore cum.
+    </p>
+  </div>
+  <div class="h-72 w-72 bg-amber-400 border border-black rounded-2xl">
+    <h1 class="text-xl text-black font-sans font-bold px-2 py-3">Hello Guys</h1>
+    <p class="text-base font-sans px-2 py-3">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio blanditiis placeat dolore cum.
+    </p>
+  </div>
+</div>
+</body>
+</html>
